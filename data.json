@@ -3,11 +3,11 @@
     "name": "aSig",
     "tag": "ASIG#701",
     "rank": "GOLD 1",
-    "rating": 1503,
+    "rating": 1488.3,
     "characters": [],
     "percentages": [],
     "wins": 6,
-    "losses": 8
+    "losses": 9
   },
   "SYS#0": {
     "name": "Syspen",
@@ -132,11 +132,11 @@
   "KEYF#539": {
     "name": "Chief Keyf",
     "tag": "KEYF#539",
-    "rank": "NONE",
-    "rating": 0,
+    "rank": "SILVER 3",
+    "rating": 1377.8,
     "characters": [],
     "percentages": [],
-    "wins": 0,
-    "losses": 0
+    "wins": 3,
+    "losses": 2
   }
 }
